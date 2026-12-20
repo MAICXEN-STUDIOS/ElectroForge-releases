@@ -1,14 +1,14 @@
 {
   "name": "ElectroForge",
-  "version": "2.0.0",
-  "latest_tag": "v2.0.0",
-  "latest_title": "ElectroForge v2.0.0",
-  "description": "v2.0.0: Full 211 interactive SVG connector/board/IC pinouts with bidirectional pin highlighting & zoom, iconic vector logos for all 38 families, 426-diode Shockley SQLite database with live I-V curves, 8-standard IEC/IEEE/GOST schematic symbols database, ESR PDFKit viewer, Constant Current LM317, 555 50% Duty, and Series/Parallel RLC.",
+  "version": "2.0.1",
+  "latest_tag": "v2.0.1",
+  "latest_title": "ElectroForge v2.0.1",
+  "description": "v2.0.1: Fixed SVG layout sizing in PinoutSVGWebView so all 211 interactive connector, board, and IC pinout diagrams render crisply with full aspect ratio.",
   "logo_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/ElectroForge-releases/main/assets/logo.png",
-  "dmg_filename": "ElectroForge-2.0.0-arm64.dmg",
+  "dmg_filename": "ElectroForge-2.0.1-arm64.dmg",
   "dmg_url": "https://github.com/MAICXEN-STUDIOS/ElectroForge-releases/releases/latest/download/ElectroForge-arm64.dmg",
-  "sha256": "70bbe520fc880a7ac172a0805f6b8c17d3f3d734e25b36224d590eb85c201c3b",
-  "size_bytes": 9223057,
+  "sha256": "396f018c506ed68e82c5de9653bb332bd5abbbf3aac7f1e8fb796c3b0515aadf",
+  "size_bytes": 9223154,
   "minimum_os": "macOS 13.0+ (Apple Silicon)",
-  "updated_at": "2026-12-20T12:07:25Z"
+  "updated_at": "2026-12-20T12:12:34Z"
 }
