@@ -1,14 +1,14 @@
 {
   "name": "ElectroForge",
-  "version": "1.1.1",
-  "latest_tag": "v1.1.1",
-  "latest_title": "ElectroForge v1.1.1",
-  "description": "v1.1.1: Real offline KaTeX 0.16.11 LaTeX engine with bundled KaTeX Math fonts for publication-grade formulas.",
+  "version": "1.2.0",
+  "latest_tag": "v1.2.0",
+  "latest_title": "ElectroForge v1.2.0",
+  "description": "v1.2.0: Added Logic Gates simulator, Decibel (dB/dBm/dBu/dBV) calculator, 25-Pair Telecom Cable Color Code, Microcontrollers (UART baud error & Timer/PWM prescaler), and MAICXEN EDGE circular reticle icons across all 54 tools.",
   "logo_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/ElectroForge-releases/main/assets/logo.png",
-  "dmg_filename": "ElectroForge-1.1.1-arm64.dmg",
+  "dmg_filename": "ElectroForge-1.2.0-arm64.dmg",
   "dmg_url": "https://github.com/MAICXEN-STUDIOS/ElectroForge-releases/releases/latest/download/ElectroForge-arm64.dmg",
-  "sha256": "c1a4202ad38cd38fde22dc4867a4fd5403c3a9446b6cc911e5fe72e6759f3935",
-  "size_bytes": 7483956,
+  "sha256": "d9eb13a8f56cb456f7c7072d2400a5c4a9ddd6091c6837af5c9f4ea312f5d0d2",
+  "size_bytes": 7589966,
   "minimum_os": "macOS 13.0+ (Apple Silicon)",
-  "updated_at": "2026-12-20T11:37:39Z"
+  "updated_at": "2026-12-20T11:45:20Z"
 }
