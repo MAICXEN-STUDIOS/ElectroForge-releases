@@ -1,14 +1,14 @@
 {
   "name": "ElectroForge",
-  "version": "1.3.0",
-  "latest_tag": "v1.3.0",
-  "latest_title": "ElectroForge v1.3.0",
-  "description": "v1.3.0: Complete 3-level Pinouts Guide with all 37 connector/board/IC families, every format variant (all 9 USB types, HDMI/DP/DVI/VGA/ATX/SATA/M.2/RJ/XLR/MIDI/OBD-II/Boards/ICs), realistic interactive gold-plated hardware drawings, and Plug/Socket mirror toggle.",
+  "version": "2.0.0",
+  "latest_tag": "v2.0.0",
+  "latest_title": "ElectroForge v2.0.0",
+  "description": "v2.0.0: Full 211 interactive SVG connector/board/IC pinouts with bidirectional pin highlighting & zoom, iconic vector logos for all 38 families, 426-diode Shockley SQLite database with live I-V curves, 8-standard IEC/IEEE/GOST schematic symbols database, ESR PDFKit viewer, Constant Current LM317, 555 50% Duty, and Series/Parallel RLC.",
   "logo_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/ElectroForge-releases/main/assets/logo.png",
-  "dmg_filename": "ElectroForge-1.3.0-arm64.dmg",
+  "dmg_filename": "ElectroForge-2.0.0-arm64.dmg",
   "dmg_url": "https://github.com/MAICXEN-STUDIOS/ElectroForge-releases/releases/latest/download/ElectroForge-arm64.dmg",
-  "sha256": "b5a15fd6ab4d786aa8eeee144475f8f0c381abc4dd727b0696d671e46ce0a269",
-  "size_bytes": 7739151,
+  "sha256": "70bbe520fc880a7ac172a0805f6b8c17d3f3d734e25b36224d590eb85c201c3b",
+  "size_bytes": 9223057,
   "minimum_os": "macOS 13.0+ (Apple Silicon)",
-  "updated_at": "2026-12-20T11:55:24Z"
+  "updated_at": "2026-12-20T12:07:25Z"
 }
