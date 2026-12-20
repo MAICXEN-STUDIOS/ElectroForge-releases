@@ -1,14 +1,14 @@
 {
   "name": "ElectroForge",
-  "version": "1.0.0",
-  "latest_tag": "v1.0.0",
-  "latest_title": "ElectroForge v1.0.0",
-  "description": "Initial public release of ElectroForge by MAICXEN EDGE",
+  "version": "1.1.0",
+  "latest_tag": "v1.1.0",
+  "latest_title": "ElectroForge v1.1.0",
+  "description": "v1.1.0: Native LaTeX math rendering, interactive Ohm's Law 12-formula wheel, live schematics & probe plots, full interactive connector/IC Pinouts diagrams, and UI layout fixes.",
   "logo_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/ElectroForge-releases/main/assets/logo.png",
-  "dmg_filename": "ElectroForge-1.0.0-arm64.dmg",
+  "dmg_filename": "ElectroForge-1.1.0-arm64.dmg",
   "dmg_url": "https://github.com/MAICXEN-STUDIOS/ElectroForge-releases/releases/latest/download/ElectroForge-arm64.dmg",
-  "sha256": "2c724432f01859f5c2c37dd7ac165c62aa659f574b89316f2fc355c352017e52",
-  "size_bytes": 7126237,
+  "sha256": "e9c39a79f75c1b8a041b946bf8eddb6da9797cf33eea4d7005ff368de76bb5fe",
+  "size_bytes": 7263997,
   "minimum_os": "macOS 13.0+ (Apple Silicon)",
-  "updated_at": "2026-12-20T11:15:44Z"
+  "updated_at": "2026-12-20T11:31:59Z"
 }
