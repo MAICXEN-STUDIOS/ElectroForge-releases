@@ -1,14 +1,14 @@
 {
   "name": "ElectroForge",
-  "version": "2.0.1",
-  "latest_tag": "v2.0.1",
-  "latest_title": "ElectroForge v2.0.1",
-  "description": "v2.0.1: Fixed SVG layout sizing in PinoutSVGWebView so all 211 interactive connector, board, and IC pinout diagrams render crisply with full aspect ratio.",
+  "version": "2.1.0",
+  "latest_tag": "v2.1.0",
+  "latest_title": "ElectroForge v2.1.0",
+  "description": "v2.1.0: Publication-grade scientific charts with labeled X/Y axes, SI units & hover HUD, Cmd+K Quick Jump Command Palette, Cmd+0 Dashboard, and one-click copy on all results.",
   "logo_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/ElectroForge-releases/main/assets/logo.png",
-  "dmg_filename": "ElectroForge-2.0.1-arm64.dmg",
+  "dmg_filename": "ElectroForge-2.1.0-arm64.dmg",
   "dmg_url": "https://github.com/MAICXEN-STUDIOS/ElectroForge-releases/releases/latest/download/ElectroForge-arm64.dmg",
-  "sha256": "396f018c506ed68e82c5de9653bb332bd5abbbf3aac7f1e8fb796c3b0515aadf",
-  "size_bytes": 9223154,
+  "sha256": "da0d7c3f83b0c03d10050d0f1e06f5c3799686b52e37e34902cf8fb94696d190",
+  "size_bytes": 9302331,
   "minimum_os": "macOS 13.0+ (Apple Silicon)",
-  "updated_at": "2026-12-20T12:12:34Z"
+  "updated_at": "2026-12-22T13:08:51Z"
 }
